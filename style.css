@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  background-color: #f0f0f0;
+}
+
+#chessboard {
+  display: grid;
+  grid-template-columns: repeat(8, 60px); /* 8 columns, 60px wide each */
+  grid-template-rows: repeat(8, 60px); /* 8 rows, 60px high each */
+  border: 5px solid #333;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px; /* To make the Unicode pieces visible */
+  cursor: pointer;
+  user-select: none; /* Prevents text selection on pieces */
+}
+
+/* Alternating colors for the squares */
+.light {
+  background-color: #f0d9b5; /* Light square color */
+}
+
+.dark {
+  background-color: #b58863; /* Dark square color */
+}
+
+/* Highlight for selected piece */
+.selected {
+  border: 3px solid #00ff00; /* Green border for selected piece */
+  box-sizing: border-box; /* To keep size consistent */
+}
+
+/* Highlight for potential moves/targets */
+.highlight {
+  background-color: rgba(255, 255, 0, 0.5); /* Yellow overlay for targets */
+}
+
+/* Styling the pieces */
+.piece {
+  line-height: 1;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Optional: Different color for pieces if needed, but Unicode is black/white */
+.white-piece {
+  color: #fff; /* White pieces */
+  text-shadow: 1px 1px 5px #000;
+}
+
+.black-piece {
+  color: #000; /* Black pieces */
+}
